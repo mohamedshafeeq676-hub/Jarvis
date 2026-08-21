@@ -1,0 +1,11 @@
+{
+  "name": "JARVIS",
+  "description": "Futuristic mobile-first personal AI assistant with voice interaction, animated reactor core, command classification, notes, reminders, and Gemini intelligence.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
+
